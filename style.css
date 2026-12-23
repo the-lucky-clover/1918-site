@@ -313,3 +313,61 @@ section[id]{scroll-margin-top:90px}
  nav.main a{font-size:14px;justify-content:center;letter-spacing:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 1918 launch: period brass, deep blue aviation field, and readable responsive cards. */
+:root{--launch-ink:#111c24;--launch-brass:#d7ad6e;--launch-paper:#f4ead4;--launch-muted:#acb9bd}
+.launch{background:radial-gradient(ellipse at 80% 0,#273e4a 0,transparent 45%),#10191f;color:var(--launch-paper);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.launch .wrap{width:min(1180px,calc(100% - 40px));max-width:none;margin-inline:auto}
+.launch .site-header{background:#101a23ed;border-bottom:1px solid #b993593d;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.launch .nav-wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:12px}
+.launch .main{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:flex-end}
+.launch .main a{font-size:13px;color:#c6d2d4;text-decoration:none}
+.launch .brand{color:#e2ba7b;text-decoration:none;font-family:Georgia,serif;font-size:30px;letter-spacing:.025em}
+.launch .brand small{display:block;font-family:system-ui,sans-serif;font-size:9px;letter-spacing:.14em;color:#b9c4c4}
+.launch a:focus-visible{outline:2px solid #f5c77f;outline-offset:5px;border-radius:3px}
+.skip-link{position:absolute;left:10px;top:-100px;background:#f1cb91;color:#101920;padding:12px;z-index:20}.skip-link:focus{top:10px}
+.launch-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.65fr);align-items:end;isolation:isolate;gap:30px;padding:clamp(26px,5vw,64px);min-height:590px;border:1px solid #b9935950;border-radius:24px;overflow:hidden;margin-top:26px;box-shadow:0 28px 90px #0006;background:#1a2c36}
+.hero-sky{position:absolute;inset:0;z-index:-2;overflow:hidden}.hero-sky img{width:100%;height:auto;display:block;min-height:45%;object-fit:cover;object-position:center;opacity:.9}
+.hero-sky:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101c24 11%,#101c24e8 35%,#182b35a0 56%,transparent 80%)}
+.hero-copy{padding-top:clamp(100px,18vw,230px);z-index:1}
+.eyebrow{display:block;font-size:11px;color:#e5bd7c;font-weight:750;letter-spacing:.15em;text-transform:uppercase;line-height:1.45}
+.signal-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e1b36b;box-shadow:0 0 9px #f5ca87;vertical-align:1px;margin-right:5px}
+.launch h1,.launch h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;color:#fff0d5;letter-spacing:-.045em;line-height:1.03;margin:14px 0 20px}
+.launch h1{font-size:clamp(52px,7.3vw,98px)}.launch h1 em{color:#e2b677;font-style:normal}
+.hero-lede{font-size:clamp(17px,2vw,22px);line-height:1.5;max-width:540px;color:#d3dedf}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.brass-button,.quiet-button{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:48px;padding:12px 20px;border-radius:9px;text-decoration:none!important;font-weight:750;font-size:14px;line-height:1.2}
+.brass-button{background:linear-gradient(#f0d09b,#bc9255);color:#19212a!important;box-shadow:inset 0 1px 0 #fff7,0 6px 24px #0005;border:1px solid #f8d6a2}
+.quiet-button{border:1px solid #91a4af77;color:#e9e5da!important;background:#192930b5}
+.micro{font-size:11px;color:#bdc7c7;line-height:1.5;margin:15px 0 0;max-width:520px}
+.hero-phone{margin:0 auto;max-width:245px;align-self:end;border:8px solid #0c141a;border-radius:28px;background:#111b22;box-shadow:0 20px 48px #000a,0 0 0 1px #e4bf8055;padding:0;overflow:hidden}
+.hero-phone img{width:100%;height:auto;display:block;border-radius:20px}.hero-phone figcaption{font-size:9px;color:#d4ba8b;text-align:center;padding:7px;letter-spacing:.13em}
+.stat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #b9935940;border-radius:14px;margin-top:17px;background:#1b2931;overflow:hidden}
+.stat-strip div{padding:20px 10px;text-align:center;border-right:1px solid #b9935930}.stat-strip div:last-child{border-right:0}
+.stat-strip strong{color:#edcb95;font-family:Georgia,serif;font-size:clamp(26px,4vw,46px);display:block}.stat-strip span{color:#bdc9ca;font-size:12px;display:block;margin-top:4px}
+.launch-section{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(25px,5vw,65px);padding:70px 0;border-bottom:1px solid #b9935930;scroll-margin-top:100px}
+.launch-section.stacked{grid-template-columns:1fr;gap:24px}.launch h2{font-size:clamp(34px,4.6vw,62px)}
+.section-copy p,.price-panel p{color:#c5d0d0;font-size:16px;max-width:620px;line-height:1.65}
+.text-link{color:#efc783;font-size:14px;font-weight:650;display:inline-block;margin:12px 0;text-decoration:none}
+.coop-plate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:20px;border:1px solid #b9935950;border-radius:18px;background:linear-gradient(140deg,#2a3d45,#16242c);box-shadow:inset 0 1px 0 #eecf9920}
+.plate-label,.coop-plate p{grid-column:1/-1;text-align:center}.plate-label{font-size:10px;color:#d7b784;letter-spacing:.14em}
+.pilot-card{display:flex;flex-direction:column;align-items:center;text-align:center;border:1px solid #b9935939;border-radius:13px;background:#131f26;min-width:0;padding:14px 5px}
+.pilot-card img{display:block;object-fit:contain;width:100%;height:auto;max-width:230px;filter:drop-shadow(0 8px 7px #0008)}
+.pilot-card b{font-size:14px;color:#efcb91;margin:8px 0 4px}.pilot-card span,.coop-plate p{font-size:12px;color:#c4cfd0;margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.feature-grid article{background:#1b2931;border:1px solid #b9935939;border-radius:15px;padding:23px}
+.feature-grid article>span{color:#dcb77b;font-weight:800;font-size:12px;letter-spacing:.12em}.feature-grid h3{font:600 22px Georgia,serif;color:#f9e9c7;margin:14px 0 10px}.feature-grid p{font-size:14px;line-height:1.6;color:#c4d0d0;margin:0}
+.shot-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.shot-grid figure{margin:0;min-width:0;background:#0e181f;border:1px solid #b9935940;border-radius:13px;overflow:hidden;box-shadow:0 8px 20px #0004}
+.shot-grid img{display:block;width:100%;height:auto}.shot-grid figcaption{padding:13px 8px;text-align:center;letter-spacing:.03em;font-size:12px;color:#efcb91}
+.price-panel{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:25px;background:linear-gradient(140deg,#31444c,#192730 55%);border:1px solid #b9935966;border-radius:20px;padding:clamp(22px,5vw,55px);margin:36px 0 48px;scroll-margin-top:100px}
+.price-card{display:flex;flex-direction:column;align-items:center;text-align:center;background:#111e26;border:1px solid #bd9c675e;border-radius:15px;padding:24px 15px;gap:8px}
+.price-card>span{font-size:10px;color:#debc87;letter-spacing:.13em;font-weight:750}.price-card strong{color:#f3cf97;font:600 clamp(54px,7vw,86px)/1 Georgia,serif;letter-spacing:-.045em}
+.price-card b{color:#f0e6d2;font-size:16px}.price-card small{font-size:11px;color:#bbc6c6;line-height:1.5;max-width:250px}
+.launch .site-footer{border-top:1px solid #b9935930;background:#111c24;color:#c2cccd}
+@media (max-width:760px){.launch .wrap{width:calc(100% - 28px)}.launch .site-header{position:relative}.launch .nav-wrap{gap:3px}.launch .main{justify-content:flex-start;gap:10px 14px}.launch-hero{grid-template-columns:1fr;gap:15px;padding:24px;min-height:0}.hero-copy{padding-top:120px}.hero-phone{display:none}.stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-strip div{border-bottom:1px solid #b9935930}.stat-strip div:nth-child(2){border-right:0}.stat-strip div:nth-child(n+3){border-bottom:0}.launch-section{grid-template-columns:1fr;padding:45px 0;gap:18px}.feature-grid{grid-template-columns:1fr}.shot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.price-panel{grid-template-columns:1fr;gap:16px}.hero-cta>a{width:100%}.launch h1{font-size:clamp(43px,11vw,74px)}.hero-sky img{width:130%;max-width:none;margin-left:-15%;height:auto}}
+@media (max-width:370px){.launch-hero{padding:17px}.hero-copy{padding-top:100px}.coop-plate{padding:11px;gap:6px}.launch .main a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+/* Smooth the raster into the hero rather than leaving a visible image edge. */
+.hero-sky img{-webkit-mask-image:linear-gradient(#000 0%,#000 58%,transparent 100%);mask-image:linear-gradient(#000 0%,#000 58%,transparent 100%)}
+@media(min-width:761px){.hero-phone{max-width:205px}}
