@@ -327,9 +327,7 @@ section[id]{scroll-margin-top:90px}
 .launch a:focus-visible{outline:2px solid #f5c77f;outline-offset:5px;border-radius:3px}
 .skip-link{position:absolute;left:10px;top:-100px;background:#f1cb91;color:#101920;padding:12px;z-index:20}.skip-link:focus{top:10px}
 .launch-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.65fr);align-items:end;isolation:isolate;gap:30px;padding:clamp(26px,5vw,64px);min-height:590px;border:1px solid #b9935950;border-radius:24px;overflow:hidden;margin-top:26px;box-shadow:0 28px 90px #0006;background:#1a2c36}
-.hero-sky{position:absolute;inset:0;z-index:-2;overflow:hidden}.hero-sky img{width:100%;height:auto;display:block;min-height:45%;object-fit:cover;object-position:center;opacity:.9}
-.hero-sky:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101c24 11%,#101c24e8 35%,#182b35a0 56%,transparent 80%)}
-.hero-copy{padding-top:clamp(100px,18vw,230px);z-index:1}
+.hero-copy{z-index:1}
 .eyebrow{display:block;font-size:11px;color:#e5bd7c;font-weight:750;letter-spacing:.15em;text-transform:uppercase;line-height:1.45}
 .signal-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e1b36b;box-shadow:0 0 9px #f5ca87;vertical-align:1px;margin-right:5px}
 .launch h1,.launch h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;color:#fff0d5;letter-spacing:-.045em;line-height:1.03;margin:14px 0 20px}
@@ -365,9 +363,82 @@ section[id]{scroll-margin-top:90px}
 .price-card>span{font-size:10px;color:#debc87;letter-spacing:.13em;font-weight:750}.price-card strong{color:#f3cf97;font:600 clamp(54px,7vw,86px)/1 Georgia,serif;letter-spacing:-.045em}
 .price-card b{color:#f0e6d2;font-size:16px}.price-card small{font-size:11px;color:#bbc6c6;line-height:1.5;max-width:250px}
 .launch .site-footer{border-top:1px solid #b9935930;background:#111c24;color:#c2cccd}
-@media (max-width:760px){.launch .wrap{width:calc(100% - 28px)}.launch .site-header{position:relative}.launch .nav-wrap{gap:3px}.launch .main{justify-content:flex-start;gap:10px 14px}.launch-hero{grid-template-columns:1fr;gap:15px;padding:24px;min-height:0}.hero-copy{padding-top:120px}.hero-phone{display:none}.stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-strip div{border-bottom:1px solid #b9935930}.stat-strip div:nth-child(2){border-right:0}.stat-strip div:nth-child(n+3){border-bottom:0}.launch-section{grid-template-columns:1fr;padding:45px 0;gap:18px}.feature-grid{grid-template-columns:1fr}.shot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.price-panel{grid-template-columns:1fr;gap:16px}.hero-cta>a{width:100%}.launch h1{font-size:clamp(43px,11vw,74px)}.hero-sky img{width:130%;max-width:none;margin-left:-15%;height:auto}}
-@media (max-width:370px){.launch-hero{padding:17px}.hero-copy{padding-top:100px}.coop-plate{padding:11px;gap:6px}.launch .main a{font-size:12px}}
+@media (max-width:760px){.launch .wrap{width:calc(100% - 28px)}.launch .site-header{position:relative}.launch .nav-wrap{gap:3px}.launch .main{justify-content:flex-start;gap:10px 14px}.launch-hero{grid-template-columns:1fr;gap:15px;padding:24px;min-height:0}.hero-phone{display:none}.stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-strip div{border-bottom:1px solid #b9935930}.stat-strip div:nth-child(2){border-right:0}.stat-strip div:nth-child(n+3){border-bottom:0}.launch-section{grid-template-columns:1fr;padding:45px 0;gap:18px}.feature-grid{grid-template-columns:1fr}.shot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.price-panel{grid-template-columns:1fr;gap:16px}.hero-cta>a{width:100%}.launch h1{font-size:clamp(43px,11vw,74px)}}
+@media (max-width:370px){.launch-hero{padding:17px}.coop-plate{padding:11px;gap:6px}.launch .main a{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-/* Smooth the raster into the hero rather than leaving a visible image edge. */
-.hero-sky img{-webkit-mask-image:linear-gradient(#000 0%,#000 58%,transparent 100%);mask-image:linear-gradient(#000 0%,#000 58%,transparent 100%)}
-@media(min-width:761px){.hero-phone{max-width:205px}}
+/* Fly on the same heading. The wingman trails to the right. */
+.launch-hero{--pad:clamp(26px,5vw,64px);padding:var(--pad);background:#101d26;row-gap:0}
+.hero-sky{
+  position:relative;isolation:isolate;grid-column:1/-1;
+  margin:calc(-1 * var(--pad)) calc(-1 * var(--pad)) 0;
+  aspect-ratio:3.35/1;
+  background:linear-gradient(180deg,#183b4d0d 30%,#101d263b 62%,#101d26 100%),
+             url("images/clouds.jpg") center 34% / cover no-repeat;
+}
+.hero-sky .insignia{
+  display:block;position:absolute;left:50%;top:43%;width:33%;height:auto;
+  transform:translate(-50%,-50%);filter:drop-shadow(0 7px 6px #0b1b2885)
+}
+.airframe{position:relative;aspect-ratio:840/648;isolation:isolate}
+.airframe img{display:block;width:100%;height:auto}
+.hero-sky .airframe{position:absolute;transform:rotate(-8deg);filter:drop-shadow(3px 8px 5px #1d334c59)}
+.hero-sky .lead{width:23%;left:6.5%;top:13%}
+.hero-sky .wing{width:21.5%;right:6.5%;top:27%}
+.pilot-card .airframe{width:96%;max-width:230px;margin-top:4%}
+/* Project each rotor onto the narrow plane perpendicular to the fuselage.
+   The spindle stays fixed to the center of the nose on the original 840 × 648 art. */
+.airframe .propeller{
+  position:absolute;display:block;pointer-events:none;
+  width:36%;aspect-ratio:1;left:49.85%;top:1.25%;
+  transform:translate(-50%,-50%) scaleY(.235);
+  border-radius:50%;
+  background:radial-gradient(circle,transparent 9%,#4231242e 55%,#5540302b 63%,#81501a22 66%,#f7df9147 69%,transparent 71%);
+}
+.propeller::before,.propeller::after{
+  content:"";position:absolute;inset:0;border-radius:50%;transform-origin:center;
+  animation:spin-prop .29s linear infinite;will-change:transform
+}
+.propeller::before{
+  background:linear-gradient(90deg,#ffdfa1 4%,#bd8840 6%,#52331a 10%,#2c1b0d 46%,#70421d 56%,#4b2b11 91%,#d79a4e 95%,#ffe6a8 97%);
+  clip-path:polygon(0 48%,4% 44%,23% 43%,46% 48%,58% 48%,85% 45%,98% 48%,100% 52%,96% 56%,77% 57%,54% 52%,42% 52%,15% 55%,2% 52%);
+  opacity:.8;
+}
+.propeller::after{
+  background:repeating-conic-gradient(from 90deg,#30231bc2 0deg,transparent 42deg,transparent 135deg,#ffe5a334 174deg,#30231bc2 180deg);
+  opacity:.68;
+}
+.wing .propeller::before,.wing .propeller::after{animation-duration:.31s;animation-delay:-.09s}
+.airframe::after{
+  content:"";position:absolute;left:49.85%;top:1.25%;width:4%;aspect-ratio:1.45;
+  transform:translate(-50%,-50%);border-radius:50% 50% 38% 38%;
+  background:radial-gradient(ellipse at 40% 24%,#ffeca9 2%,#ad7530 47%,#3f2413 80%);
+  box-shadow:0 1px 2px #302416b3;
+}
+@keyframes spin-prop{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){
+  .airframe .propeller{background:none}
+  .propeller::before{opacity:1;will-change:auto}
+  .propeller::after{display:none}
+}
+.launch .hero-copy{padding-top:0;align-self:center}
+.launch .micro{font-size:clamp(13px,1.2vw,15px);color:#c9d7da;max-width:47ch}
+@media(min-width:761px){.hero-phone{max-width:clamp(146px,16vw,195px)}}
+@media(max-width:760px){
+  .launch .wrap{padding-inline:0}
+  .launch .nav-wrap{flex-direction:column;gap:0;padding-block:6px}
+  .launch .brand{display:flex;align-items:center;gap:12px;line-height:1.15;min-height:44px}
+  .launch .main{display:grid;width:100%;grid-template-columns:repeat(3,1fr);gap:0 3px}
+  .launch .main a{justify-content:center;line-height:1.2;min-height:44px}
+  .launch-hero{margin-top:16px}
+  .launch-hero{--pad:clamp(17px,5vw,28px)}
+  .hero-sky{aspect-ratio:2.66/1}
+  .hero-sky .lead{width:26%;left:3%;top:16%}
+  .hero-sky .wing{width:24%;right:3%;top:29%}
+  .hero-sky .insignia{width:36%}
+  .launch h1{font-size:clamp(35px,11.5vw,70px)}
+  .hero-copy .eyebrow{font-size:clamp(9px,2.45vw,11px);letter-spacing:.1em}
+  .launch .hero-lede{font-size:17px}
+}
+@media(min-width:540px) and (max-width:760px){
+  .launch .main{grid-template-columns:repeat(6,auto);justify-content:space-around}
+}
