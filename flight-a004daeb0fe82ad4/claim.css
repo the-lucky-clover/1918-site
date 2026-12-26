@@ -1,0 +1,44 @@
+[hidden]{display:none!important}
+.invite{min-height:100vh;background:radial-gradient(ellipse at 50% -8%,#364a55 0,transparent 55%),#10191f}
+.invite .invitation{max-width:900px;padding:32px 0 18px}
+.home-link{display:inline-flex;min-height:44px;align-items:center;color:#e7d0a9;text-decoration:none;font-size:14px;font-weight:650}
+.invite-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;margin:10px 0 34px}
+.invite-art{position:relative;min-height:260px;overflow:hidden;border:1px solid #b993594d;border-radius:16px;background:linear-gradient(0deg,#10191ff0,#1b2b3250),url('../images/formation.jpg') center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-shadow:0 22px 60px #0004}
+.invite-art img{width:min(100%,300px);height:auto;filter:drop-shadow(0 12px 10px #000a)}
+.invite-art p{font-size:10px;font-weight:750;letter-spacing:.1em;text-align:center;color:#e7bd82;margin:15px 0 0}
+.intro-copy h1{font:600 clamp(38px,6.1vw,68px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:12px 0 18px}
+.intro-copy p{color:#e0dfd4;font-size:17px;line-height:1.55}
+.intro-copy .invite-note{font-size:13px;color:#acb9bd}
+.claim-plate{border:1px solid #c9a45c80;border-radius:14px;padding:clamp(20px,4vw,40px);background:linear-gradient(145deg,#23343d,#131e26 65%);box-shadow:inset 0 1px 0 #c9a45c33,0 18px 64px #0005;margin-bottom:20px;max-width:660px;margin-inline:auto}
+.plate-kicker{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#dfbc82;font-weight:750}
+.plate-kicker span:last-child{color:#c4cdd0}
+.invite .claim-plate h2{font:600 clamp(31px,5vw,43px)/1.15 Georgia,serif;color:#fff0d5;letter-spacing:-.03em;margin:17px 0 8px}
+#status{color:#e0dfd4;margin:10px 0 22px;min-height:24px}
+#claim-form{display:grid;gap:13px}
+#claim-form>label:not(.consent){font-weight:700;font-size:14px;color:#f4ead4}
+#phrase{display:block;box-sizing:border-box;width:100%;border:1px solid #c9a45c8f;background:#10191f;color:#fff0d5;border-radius:8px;font:650 17px/1.25 system-ui,sans-serif;letter-spacing:.02em;min-height:52px;padding:12px 13px}
+#phrase::placeholder{color:#a0acb2;font-weight:400}
+#phrase-help,.privacy-note{font-size:13px;color:#bcc7ca;line-height:1.5}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;border:1px solid #b9935940;border-radius:8px;background:#111c24}
+.dates span{font-size:12px;color:#b8c7cc}.dates strong{display:block;font-size:14px;color:#f5deba}
+.holder-terms, .issued-card details{border:1px solid #b9935945;border-radius:9px;padding:14px;background:#10191f;font-size:13px;line-height:1.5}
+.holder-terms summary,.issued-card summary{font-size:14px;font-weight:700;cursor:pointer;color:#f4ead4}
+.holder-terms p,.issued-card details p{margin:10px 0}
+#regional-terms,#issued-terms{white-space:pre-wrap;overflow-wrap:anywhere;color:#ccd4d5;margin:12px 0;}
+.consent{display:grid;grid-template-columns:23px 1fr;align-items:start;gap:10px;font-size:14px;line-height:1.5;margin:2px 0}
+.consent input{margin:4px 0 0;width:20px;height:20px;accent-color:#c9a45c}
+.invite button,.invite a.brass-button,.invite a.quiet-button{min-height:48px;cursor:pointer}
+.invite :focus-visible{outline:3px solid #f3d397;outline-offset:3px}
+.invite button:disabled{cursor:not-allowed;opacity:.55}
+#claim-button{width:100%;font-size:16px}
+.issued-card{background:#172b24;border:1px solid #91b6a47c;border-radius:12px;padding:20px;margin-top:15px;color:#f7ead3}
+.issued-card h3{font:600 28px/1.1 Georgia,serif;margin:12px 0}
+.issued-code{display:block;letter-spacing:.08em;font:700 clamp(18px,4.3vw,27px)/1.4 ui-monospace,monospace;padding:15px;border:1px solid #d7ad6e66;background:#102019;overflow-wrap:anywhere;border-radius:8px;user-select:all;color:#ffe0ad}
+.issued-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.invite-footer{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;color:#bcc7ca;font-size:13px;padding:20px}
+.invite-footer a,.support-line a,.holder-terms a,.issued-card a:not(.brass-button),.privacy-note a{color:#efd2a1}
+.support-line{font-size:13px;color:#bcc7ca;margin-bottom:0}
+.invite-hero,.claim-plate{animation:arrive .45s cubic-bezier(.22,.72,.25,1) both}.claim-plate{animation-delay:.08s}
+@keyframes arrive{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@media(max-width:640px){.invite .invitation{width:calc(100% - 32px);padding-top:16px}.invite-hero{grid-template-columns:1fr;gap:12px;margin-bottom:22px}.invite-art{min-height:200px;padding:22px}.invite-art img{max-width:240px}.intro-copy h1{margin:12px 0;font-size:43px}.intro-copy p{margin:12px 0}.claim-plate{padding:20px 16px}.issued-actions>*{flex:1 1 100%}.dates{gap:8px;padding:10px}.dates strong{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.invite-hero,.claim-plate{animation:none!important;opacity:1;transform:none}}
